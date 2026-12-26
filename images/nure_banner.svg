@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="160" viewBox="0 0 660 160" role="img" aria-label="Банер офіційного сайту ХНУРЕ">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#132c52"/>
+      <stop offset="100%" stop-color="#1f4e8c"/>
+    </linearGradient>
+  </defs>
+  <rect width="660" height="160" rx="12" fill="url(#bg)"/>
+  <rect x="8" y="8" width="644" height="144" rx="8" fill="none" stroke="#f2b705" stroke-width="2.5"/>
+  <circle cx="86" cy="80" r="44" fill="#f2b705"/>
+  <circle cx="86" cy="80" r="36" fill="#132c52"/>
+  <text x="86" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#f2b705">ХНУРЕ</text>
+  <text x="86" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" fill="#ffffff">NURE</text>
+  <text x="155" y="64" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Харківський національний університет</text>
+  <text x="155" y="92" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">радіоелектроніки</text>
+  <text x="155" y="122" font-family="Arial, sans-serif" font-size="14" fill="#ffe28a">Перший серед кращих • Перейти на офіційний сайт nure.ua →</text>
+</svg>
