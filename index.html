@@ -3,238 +3,194 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Лабораторна робота №1 з дисципліни Веб-розробка. Варіант 0. Виконав Теплов Максим Олександрович, група КІУКІу-25-1.">
-    <meta name="keywords" content="HTML, ХНУРЕ, Веб-розробка, КІУКІу-25-1, лабораторна робота 1">
-    <meta name="author" content="Теплов Максим Олександрович">
-    <title>Лабораторна робота №1 - Варіант 0 | Теплов М. О.</title>
+    <meta name="description" content="Навчальний HTML-документ до лабораторної роботи №1 (варіант 0) без використання CSS.">
+    <title>Навчальний довідник - ЛР №1 (Варіант 0)</title>
 </head>
-<body id="top">
-    <header>
-        <h1>Лабораторна робота №1</h1>
-        <p><b>Тема:</b> Основи побудови та публікації HTML-документів</p>
-        <p><b>Варіант:</b> 0</p>
-        <p><b>Виконав:</b> ст. гр. КІУКІу-25-1 Теплов Максим Олександрович</p>
-        <nav>
-            <h2>Зміст сторінки</h2>
-            <ul>
-                <li><a href="#task-text">1. Оформлений текст</a></li>
-                <li><a href="#task-list">2. Дворівневий список з питаннями та варіантами відповідей</a></li>
-                <li><a href="#task-table">3. Таблиця успішності студентів</a></li>
-                <li><a href="#task-form">4. Форма реєстрації відвідувача сайту</a></li>
-                <li><a href="#task-banner">5. Зображення-банер університету</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <hr>
-
-    <main>
-        <section id="task-text">
-            <h2>1. Оформлений текст</h2>
-            <p>
-                Основна <b>тригонометрична тотожність</b>:<br>
-                <i>cos</i><sup>2</sup><b>&alpha;</b> + <i>sin</i><sup>2</sup><b>&alpha;</b> = 1<br>
-                Приклад суворої нерівності: &alpha;&lt;&beta;.<br>
-                Нестрога нерівність &alpha;&le;&beta; означає, що<br>
-                або &alpha;&lt;&beta;, або &alpha;=&beta;.
-            </p>
-        </section>
-
-        <hr>
-
-        <section id="task-list">
-            <h2>2. Дворівневий список з питаннями та варіантами відповідей</h2>
-            <p>Міні-тест з основ HTML для перевірки знань:</p>
-            <ol>
-                <li>
-                    <b>Який тег використовується для створення гіперпосилання у HTML?</b>
-                    <ul>
-                        <li>&lt;link&gt;</li>
-                        <li>&lt;a&gt;</li>
-                        <li>&lt;href&gt;</li>
-                        <li>&lt;url&gt;</li>
-                    </ul>
-                </li>
-                <li>
-                    <b>Який атрибут тега &lt;img&gt; є обов'язковим для проходження валідації?</b>
-                    <ul>
-                        <li>title</li>
-                        <li>alt</li>
-                        <li>border</li>
-                        <li>align</li>
-                    </ul>
-                </li>
-                <li>
-                    <b>За допомогою якого тега створюється нумерований список?</b>
-                    <ul>
-                        <li>&lt;ul&gt;</li>
-                        <li>&lt;dl&gt;</li>
-                        <li>&lt;ol&gt;</li>
-                        <li>&lt;li&gt;</li>
-                    </ul>
-                </li>
-                <li>
-                    <b>Який елемент задає заголовок таблиці в HTML?</b>
-                    <ul>
-                        <li>&lt;caption&gt;</li>
-                        <li>&lt;thead&gt;</li>
-                        <li>&lt;title&gt;</li>
-                        <li>&lt;legend&gt;</li>
-                    </ul>
-                </li>
-            </ol>
-        </section>
-
-        <hr>
-
-        <section id="task-table">
-            <h2>3. Таблиця успішності 3-х студентів з дисциплін 3-го курсу</h2>
-            <table border="1">
-                <caption>Успішність студентів групи КІУКІу-25-1 за результатами семестрового контролю</caption>
-                <thead>
-                    <tr>
-                        <th rowspan="2" scope="col">№</th>
-                        <th rowspan="2" scope="col">Прізвище та ініціали</th>
-                        <th colspan="4" scope="colgroup">Дисципліни 3-го курсу (бали за 100-бальною шкалою)</th>
-                        <th rowspan="2" scope="col">Середній бал</th>
-                    </tr>
-                    <tr>
-                        <th scope="col">Веб-розробка</th>
-                        <th scope="col">Комп'ютерні мережі</th>
-                        <th scope="col">Системне ПЗ</th>
-                        <th scope="col">Мікроконтролери</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>Коваленко О. І.</td>
-                        <td>95</td>
-                        <td>91</td>
-                        <td>93</td>
-                        <td>90</td>
-                        <td><b>92,25</b></td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Бондаренко Д. С.</td>
-                        <td>88</td>
-                        <td>84</td>
-                        <td>86</td>
-                        <td>82</td>
-                        <td><b>85,00</b></td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>Мельник А. В.</td>
-                        <td>92</td>
-                        <td>89</td>
-                        <td>90</td>
-                        <td>94</td>
-                        <td><b>91,25</b></td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <th colspan="2" scope="row">Середній бал по дисципліні</th>
-                        <td>91,67</td>
-                        <td>88,00</td>
-                        <td>89,67</td>
-                        <td>88,67</td>
-                        <td><b>89,50</b></td>
-                    </tr>
-                </tfoot>
-            </table>
-        </section>
-
-        <hr>
-
-        <section id="task-form">
-            <h2>4. Форма реєстрації відвідувача сайту</h2>
-            <form action="#" method="post">
-                <fieldset>
-                    <legend>Реєстраційні дані нового користувача</legend>
+<body id="page-start">
+    <table border="1" width="100%" cellpadding="12" cellspacing="0">
+        <tr>
+            <td colspan="2">
+                <h1>Навчальний довідник студента (Лабораторна робота №1)</h1>
+                <p><strong>Дисципліна:</strong> Веб-розробка | <strong>Варіант:</strong> 0 | <strong>Виконав:</strong> Теплов М. О. (КІУКІу-25-1)</p>
+            </td>
+        </tr>
+        <tr valign="top">
+            <td width="22%">
+                <h2>Розділи</h2>
+                <ul>
+                    <li><a href="#math-block">Тригонометрична тотожність</a></li>
+                    <li><a href="#quiz-block">Питання та відповіді</a></li>
+                    <li><a href="#grades-block">Успішність студентів</a></li>
+                    <li><a href="#signup-block">Реєстрація відвідувача</a></li>
+                    <li><a href="#portal-block">Портал ХНУРЕ</a></li>
+                </ul>
+            </td>
+            <td width="78%">
+                <div id="math-block">
+                    <h2>Математичні формули та нерівності</h2>
                     <p>
-                        <label for="reg-login">Логін:</label><br>
-                        <input type="text" id="reg-login" name="login" placeholder="Введіть логін" minlength="3" maxlength="30" required>
+                        Основна <b>тригонометрична тотожність</b>:<br>
+                        <i>cos</i><sup>2</sup><b>&alpha;</b> + <i>sin</i><sup>2</sup><b>&alpha;</b> = 1<br>
+                        Приклад суворої нерівності: &alpha;&lt;&beta;.<br>
+                        Нестрога нерівність &alpha;&le;&beta; означає, що<br>
+                        або &alpha;&lt;&beta;, або &alpha;=&beta;.
                     </p>
-                    <p>
-                        <label for="reg-email">Електронна пошта (E-mail):</label><br>
-                        <input type="email" id="reg-email" name="email" placeholder="example@nure.ua" required>
-                    </p>
-                    <p>
-                        <label for="reg-password">Пароль:</label><br>
-                        <input type="password" id="reg-password" name="password" minlength="6" placeholder="Мінімум 6 символів" required>
-                    </p>
-                    <p>
-                        <label for="reg-password-confirm">Підтвердження пароля:</label><br>
-                        <input type="password" id="reg-password-confirm" name="password_confirm" minlength="6" placeholder="Повторіть пароль" required>
-                    </p>
-                    <p>
-                        <label for="reg-fullname">Повне ім'я:</label><br>
-                        <input type="text" id="reg-fullname" name="fullname" placeholder="Прізвище та ім'я">
-                    </p>
-                    <p>
-                        <label for="reg-birthdate">Дата народження:</label><br>
-                        <input type="date" id="reg-birthdate" name="birthdate">
-                    </p>
-                    <p>
-                        <label for="reg-role">Статус відвідувача:</label><br>
-                        <select id="reg-role" name="role">
-                            <option value="student">Студент</option>
-                            <option value="applicant">Абітурієнт</option>
-                            <option value="teacher">Викладач</option>
-                            <option value="guest">Гість</option>
-                        </select>
-                    </p>
-                    <p>
-                        Стать:<br>
-                        <label><input type="radio" name="gender" value="male" checked> Чоловіча</label>
-                        <label><input type="radio" name="gender" value="female"> Жіноча</label>
-                        <label><input type="radio" name="gender" value="other"> Не вказувати</label>
-                    </p>
-                    <p>
-                        Тематика розсилки:<br>
-                        <label><input type="checkbox" name="topics" value="news" checked> Новини сайту</label><br>
-                        <label><input type="checkbox" name="topics" value="webdev"> Матеріали з веб-розробки</label><br>
-                        <label><input type="checkbox" name="topics" value="events"> Анонси подій університету</label>
-                    </p>
-                    <p>
-                        <label for="reg-about">Про себе:</label><br>
-                        <textarea id="reg-about" name="about" rows="4" cols="45" placeholder="Коротка інформація про вас (необов'язково)"></textarea>
-                    </p>
-                    <p>
-                        <label>
-                            <input type="checkbox" name="agree" value="yes" required>
-                            Я погоджуюся з правилами користування сайтом
-                        </label>
-                    </p>
-                    <p>
-                        <input type="submit" value="Зареєструватися">
-                        <input type="reset" value="Очистити форму">
-                    </p>
-                </fieldset>
-            </form>
-        </section>
+                </div>
 
-        <hr>
+                <hr>
 
-        <section id="task-banner">
-            <h2>5. Посилання та зображення (банер університету)</h2>
-            <p>Натисніть на банер нижче, щоб перейти на офіційний сайт Харківського національного університету радіоелектроніки:</p>
-            <p>
-                <a href="https://nure.ua/" target="_blank" rel="noopener noreferrer">
-                    <img src="images/nure_banner.svg" alt="Банер ХНУРЕ - перехід на офіційний сайт Харківського національного університету радіоелектроніки" width="660" height="160">
-                </a>
-            </p>
-        </section>
-    </main>
+                <div id="quiz-block">
+                    <h2>Контрольні питання з вебтехнологій</h2>
+                    <ol>
+                        <li>
+                            Який елемент оголошує тип документа HTML5?
+                            <ol type="a">
+                                <li>&lt;!DOCTYPE html&gt;</li>
+                                <li>&lt;html version="5"&gt;</li>
+                                <li>&lt;meta type="html5"&gt;</li>
+                            </ol>
+                        </li>
+                        <li>
+                            Яка пара тегів формує рядок та комірку даних у таблиці?
+                            <ol type="a">
+                                <li>&lt;row&gt; та &lt;cell&gt;</li>
+                                <li>&lt;tr&gt; та &lt;td&gt;</li>
+                                <li>&lt;tb&gt; та &lt;th&gt;</li>
+                            </ol>
+                        </li>
+                        <li>
+                            Який атрибут тега &lt;a&gt; визначає адресу переходу?
+                            <ol type="a">
+                                <li>src</li>
+                                <li>target</li>
+                                <li>href</li>
+                            </ol>
+                        </li>
+                    </ol>
+                </div>
 
-    <hr>
+                <hr>
 
-    <footer>
-        <p>&copy; 2026 Теплов Максим Олександрович, гр. КІУКІу-25-1, ХНУРЕ.</p>
-        <p><a href="#top">&uarr; Повернутися до початку сторінки</a></p>
-    </footer>
+                <div id="grades-block">
+                    <h2>Успішність 3-х студентів з дисциплін 3-го курсу</h2>
+                    <table border="1" cellpadding="6" cellspacing="0">
+                        <caption>Підсумкові оцінки за семестр (100-бальна шкала)</caption>
+                        <thead>
+                            <tr>
+                                <th rowspan="2" scope="col">Студент</th>
+                                <th colspan="3" scope="colgroup">Дисципліни 3-го курсу</th>
+                                <th rowspan="2" scope="col">Середній бал</th>
+                            </tr>
+                            <tr>
+                                <th scope="col">Веб-розробка</th>
+                                <th scope="col">Комп'ютерні мережі</th>
+                                <th scope="col">Архітектура комп'ютерів</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Гончаренко І. П.</td>
+                                <td>94</td>
+                                <td>89</td>
+                                <td>91</td>
+                                <td><b>91,3</b></td>
+                            </tr>
+                            <tr>
+                                <td>Савченко М. В.</td>
+                                <td>86</td>
+                                <td>82</td>
+                                <td>85</td>
+                                <td><b>84,3</b></td>
+                            </tr>
+                            <tr>
+                                <td>Кравчук О. Р.</td>
+                                <td>97</td>
+                                <td>93</td>
+                                <td>95</td>
+                                <td><b>95,0</b></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <hr>
+
+                <div id="signup-block">
+                    <h2>Реєстрація відвідувача сайту</h2>
+                    <form action="#" method="post">
+                        <table border="0" cellpadding="5" cellspacing="0">
+                            <tr>
+                                <td><label for="user-nick">Логін:</label></td>
+                                <td><input type="text" id="user-nick" name="nick" placeholder="ivan_k" required></td>
+                            </tr>
+                            <tr>
+                                <td><label for="user-mail">E-mail:</label></td>
+                                <td><input type="email" id="user-mail" name="mail" placeholder="student@nure.ua" required></td>
+                            </tr>
+                            <tr>
+                                <td><label for="user-pass">Пароль:</label></td>
+                                <td><input type="password" id="user-pass" name="pass" minlength="6" required></td>
+                            </tr>
+                            <tr>
+                                <td><label for="user-faculty">Факультет:</label></td>
+                                <td>
+                                    <select id="user-faculty" name="faculty">
+                                        <option value="kiu">КІУ</option>
+                                        <option value="kn">КН</option>
+                                        <option value="it">ІТМ</option>
+                                        <option value="other">Інший</option>
+                                    </select>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Курс навчання:</td>
+                                <td>
+                                    <label><input type="radio" name="course" value="1"> 1</label>
+                                    <label><input type="radio" name="course" value="2"> 2</label>
+                                    <label><input type="radio" name="course" value="3" checked> 3</label>
+                                    <label><input type="radio" name="course" value="4"> 4</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Сповіщення:</td>
+                                <td>
+                                    <label><input type="checkbox" name="alerts" value="news" checked> Новини кафедри</label><br>
+                                    <label><input type="checkbox" name="alerts" value="schedule"> Зміни розкладу</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><label for="user-note">Коментар:</label></td>
+                                <td><textarea id="user-note" name="note" rows="3" cols="35" placeholder="Додаткова інформація"></textarea></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td>
+                                    <button type="submit">Зареєструватися</button>
+                                    <button type="reset">Скинути</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+                </div>
+
+                <hr>
+
+                <div id="portal-block">
+                    <h2>Офіційний сайт університету</h2>
+                    <p>Натисніть на банер для переходу на офіційний портал ХНУРЕ:</p>
+                    <p>
+                        <a href="https://nure.ua/" target="_blank" rel="noopener noreferrer">
+                            <img src="images/nure_banner.svg" alt="Банер ХНУРЕ - перехід на офіційний сайт nure.ua" width="600" height="120">
+                        </a>
+                    </p>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2">
+                <a href="#page-start">На початок сторінки</a>
+            </td>
+        </tr>
+    </table>
 </body>
 </html>
